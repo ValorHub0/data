@@ -1,7 +1,7 @@
 {
   "source": "https://elvebredd.com/calculator",
-  "scrapedAt": "2026-12-24T05:42:45.225Z",
-  "count": 3537,
+  "scrapedAt": "2026-12-24T18:35:17.356Z",
+  "count": 3538,
   "pets": [
     {
       "id": 0,
@@ -78637,6 +78637,29 @@
       "mvalueRide": null,
       "mvalueFly": null,
       "mvalueFlyRide": null
+    },
+    {
+      "id": 3559,
+      "name": "Aurelicorn",
+      "image": "/images/pets/Aurelicorn.png",
+      "rarity": "legendary",
+      "category": null,
+      "flyRide": false,
+      "rvalue": 12,
+      "nvalue": 52,
+      "mvalue": 220,
+      "rvalueNopotion": 12,
+      "rvalueRide": 12.5,
+      "rvalueFly": 12.6,
+      "rvalueFlyRide": 13.5,
+      "nvalueNopotion": 50,
+      "nvalueRide": 51,
+      "nvalueFly": 51,
+      "nvalueFlyRide": 52,
+      "mvalueNopotion": 217,
+      "mvalueRide": 218,
+      "mvalueFly": 218.9,
+      "mvalueFlyRide": 220
     }
   ]
 }
