@@ -1,6 +1,6 @@
 {
   "source": "https://elvebredd.com/calculator",
-  "scrapedAt": "2026-12-31T05:52:31.615Z",
+  "scrapedAt": "2026-12-31T19:42:54.013Z",
   "count": 3548,
   "pets": [
     {
@@ -75744,7 +75744,7 @@
       "image": "/images/pets/Panda Cap.png",
       "rarity": "rare",
       "flyRide": false,
-      "rvalue": 2300,
+      "rvalue": 2200,
       "nvalue": null,
       "mvalue": null,
       "rvalueNopotion": null,
